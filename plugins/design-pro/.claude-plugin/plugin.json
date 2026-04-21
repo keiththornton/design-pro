@@ -1,0 +1,9 @@
+{
+  "name": "design-pro",
+  "version": "1.0.0",
+  "description": "A structured frontend design development workflow — brainstorm, style packages, style guide, dev plan, and Playwright testing across all viewports.",
+  "author": "Keith Thornton",
+  "skills": [
+    "skills/design-pro"
+  ]
+}
