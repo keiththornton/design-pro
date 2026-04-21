@@ -1,9 +1,22 @@
 {
-    "name": "design-pro",
-    "plugins": [{
-      "name": "Design Pro",
-      "description": "Structured frontend design workflow",
-      "source": { "source": "github", "repo": "keiththornton/design-pro" },
-      "category": "Design & UI/UX"
-    }]
+  "name": "keiththornton-design-pro",
+  "description": "Professional frontend UI/UX design workflow skill for Claude Code",
+  "owner": {
+    "name": "Keith Thornton",
+    "github": "keiththornton"
+  },
+  "plugins": [
+    {
+      "name": "design-pro",
+      "description": "A structured frontend design development workflow — brainstorm, style packages, style guide, dev plan, and Playwright testing across all viewports.",
+      "source": {
+        "source": "github",
+        "repo": "keiththornton/design-pro",
+        "path": "plugins/design-pro"
+      },
+      "category": "Design & UI/UX",
+      "tags": ["frontend", "design", "ui", "ux", "react", "playwright", "css"],
+      "strict": false
+    }
+  ]
 }
