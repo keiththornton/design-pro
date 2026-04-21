@@ -1,0 +1,9 @@
+{
+     "name": "design-pro",
+     "plugins": [{
+       "name": "",
+       "description": "Structured frontend design workflow",
+       "source": { "source": "github", "repo": "keiththornton/" },
+       "category": "Design & UI/UX"
+     }]
+}
