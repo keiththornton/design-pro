@@ -11,11 +11,20 @@ claude plugin install design-pro
 
 ## Usage
 
-Start a Claude Code session in your project and say what you want to build. Claude will run the full design-pro workflow automatically, or you can invoke it directly:
+Start a Claude Code session in your project and just say what you want to build — the skill activates automatically:
 
 ```
-/design-pro build a dashboard for tracking sales metrics
+build me a dashboard for tracking sales metrics
 ```
+
+Or invoke it explicitly with the namespaced slash command:
+
+```
+/design-pro:design-pro
+```
+
+> Plugin skills are always namespaced as `/<plugin>:<skill>`, so the command is
+> `/design-pro:design-pro`, not `/design-pro`.
 
 ## What it does
 
