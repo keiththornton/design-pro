@@ -9,11 +9,7 @@
     {
       "name": "design-pro",
       "description": "A structured frontend design development workflow — brainstorm, style packages, style guide, dev plan, and Playwright testing across all viewports.",
-      "source": {
-        "source": "github",
-        "repo": "keiththornton/design-pro",
-        "path": "plugins/design-pro"
-      },
+      "source": "./plugins/design-pro",
       "category": "Design & UI/UX",
       "tags": ["frontend", "design", "ui", "ux", "react", "playwright", "css"],
       "strict": false

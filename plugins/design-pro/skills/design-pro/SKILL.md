@@ -8,7 +8,7 @@ description: >
   "new frontend project", "redesign this UI", or any substantial frontend creation request.
   Walk through brainstorm, plan, style guide, dev plan, and Playwright testing phases.
   Always use this full flow for new frontend projects — never skip phases.
-compatibility: Requires bash and web_search tools. Phase 5 requires Playwright MCP.
+compatibility: Requires Bash and WebSearch tools. Phase 5 requires the Playwright MCP.
 ---
 
 # Frontend Design Development Flow
@@ -238,8 +238,8 @@ Do this silently after receiving the overrides — no need to ask more questions
 
 Run targeted searches based on the package chosen and overrides given:
 ```
-web_search("[package aesthetic] web UI design examples [year]")
-web_search("[domain] [dark/light] UI design inspiration")
+WebSearch("[package aesthetic] web UI design examples [year]")
+WebSearch("[domain] [dark/light] UI design inspiration")
 ```
 
 Pull 3 references. At least one must be from a **different industry** that shares the right feel. For each, note the **one specific thing worth stealing** — not "it looks nice," but the exact element: the card hover, the type scale, the nav animation.
@@ -699,4 +699,4 @@ Do not mark Phase 5 complete until every item is checked:
 - **The iterative loop is mandatory.** Test → log bugs → fix → re-test. One pass is never the final pass.
 - **Playwright tests should find bugs.** If the first run finds nothing, the tests weren't thorough enough. The CSS bug hunt checklist in 5.3 exists to force real scrutiny — go through it line by line.
 - **Emoji are banned in UI output.** No 🚀, no ✅, no 📊 — not in buttons, labels, headings, nav items, empty states, or anywhere else in the interface. Every icon must come from a library: Lucide (default), Heroicons, Phosphor, or Radix Icons. If you find yourself typing an emoji into a component, stop and replace it with the correct library icon.
-- **Read `/mnt/skills/public/frontend-design/SKILL.md`** for additional design aesthetics guidance during Phase 1 and 3.
+- **If a `frontend-design` skill is available, invoke it** (via the Skill tool) for additional design aesthetics guidance during Phase 1 and 3. Do not hardcode an absolute path — skill locations differ across environments.
